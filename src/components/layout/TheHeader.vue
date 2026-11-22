@@ -3,6 +3,7 @@ import { ref, nextTick, onMounted, onUnmounted, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import BaseButton from '../ui/BaseButton.vue'
 import RollingText from '../ui/RollingText.vue'
+import HeaderLogo from './HeaderLogo.vue'
 import { useActiveSection } from '../../composables/useActiveSection.js'
 import { messengers, withIdPrefix } from '../../utils/messengers.js'
 import { scrollToSameAnchor } from '../../utils/headerOffset.js'
@@ -185,7 +186,7 @@ onUnmounted(() => {
   <header class="site-header">
     <div class="site-header__inner" :class="{ 'is-hidden': isHidden }">
       <RouterLink to="/" class="site-header__logo" @click="closeMenu">
-        <img src="/logo/logo-light.svg" alt="m/design" width="175" height="51" />
+        <HeaderLogo />
       </RouterLink>
 
       <nav class="site-header__nav" aria-label="Блоки главной">
@@ -328,12 +329,6 @@ onUnmounted(() => {
   flex: none;
   align-items: center;
   margin-right: auto;
-}
-
-.site-header__logo img {
-  display: block;
-  height: var(--logo-h);
-  width: auto;
 }
 
 /* меню внутри панели, справа у кнопки; отступы между пунктами дают их поля */
