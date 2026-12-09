@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>avito bento</title>
+<style>
+@font-face{font-family:G;src:url(../avito-visual/img/Gilroy-Extrabold.woff2);font-weight:800}
+@font-face{font-family:G;src:url(../avito-visual/img/Gilroy-Semibold.woff2);font-weight:600}
+@font-face{font-family:G;src:url(../avito-visual/img/Gilroy-Medium.woff2);font-weight:500}
+:root{--bg:#E8EBF1;--ink:#15161A;--blue:#2D5BFF;--yel:#FFE600;--t2:#6C707A;--w:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#444;font-family:G,sans-serif;color:var(--ink)}
+.s{width:1600px;height:1200px;position:relative;overflow:hidden;margin:0 0 40px;background:var(--bg)}
+/* поля 200px — продолжение сетки, без смысла */
+.bl{position:absolute;width:300px;border-radius:36px;background:rgba(255,255,255,.55)}
+.q{position:absolute;left:200px;top:0;width:1200px;height:1200px}
+.guide .q{outline:4px dashed #FF2D2D;outline-offset:-4px}
+.b{position:absolute;left:40px;top:40px;width:1120px;height:1120px;display:grid;gap:20px}
+.t{background:var(--w);border-radius:36px;padding:34px;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.dark{background:var(--ink);color:#fff}.blue{background:var(--blue);color:#fff}.yel{background:var(--yel)}
+.H{font-weight:800;text-transform:uppercase;letter-spacing:-3px;line-height:.9}
+.H em{font-style:normal;color:var(--blue)}.dark .H em{color:var(--yel)}
+.lab{font-weight:800;text-transform:uppercase;letter-spacing:-1px;line-height:1;font-size:40px}
+.sub{font-weight:500;font-size:26px;line-height:1.3;color:var(--t2);margin-top:12px}
+.dark .sub,.blue .sub{color:rgba(255,255,255,.7)}
+.pills{display:flex;gap:12px;flex-wrap:wrap}
+.pl{border:2.5px solid currentColor;border-radius:999px;padding:8px 20px;font-weight:600;font-size:25px;white-space:nowrap}
+.ic{width:84px;height:84px;border-radius:24px;background:#EEF1FF;display:flex;align-items:center;justify-content:center;margin-bottom:auto}
+.ic svg{width:46px;height:46px;stroke:var(--blue);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dark .ic{background:rgba(255,255,255,.08)}.dark .ic svg{stroke:var(--yel)}
+.w{padding:16px;align-items:center;justify-content:center}
+.w img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;border-radius:20px;object-fit:contain}
+.num{position:absolute;right:30px;top:28px;font-weight:600;font-size:24px;opacity:.5}
+.arr{font-weight:800;font-size:60px;line-height:1;margin-left:auto}
+.q-t{font-weight:500;font-size:28px;line-height:1.35}
+.q-a{margin-top:auto;padding-top:18px;font-weight:600;font-size:24px;color:var(--t2);display:flex;gap:10px;align-items:center}
+.q-a b{width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px}
+.stars{color:#FFB400;font-size:30px;letter-spacing:2px}
+.big{font-weight:800;letter-spacing:-6px;line-height:.85}
+</style></head><body>
+
+<!-- 1 ОБЛОЖКА -->
+<section class="s">
+  <div class="bl" style="left:-120px;top:40px;height:520px"></div><div class="bl" style="left:-120px;top:580px;height:580px"></div>
+  <div class="bl" style="right:-120px;top:40px;height:700px"></div><div class="bl" style="right:-120px;top:760px;height:400px"></div>
+  <div class="q"><div class="b" style="grid-template-columns:1fr 1fr 1fr;grid-template-rows:330px 1fr 1fr 150px;grid-template-areas:'h h h' 'p r f' 'p c f' 'p n n'">
+    <div class="t dark" style="grid-area:h;justify-content:space-between">
+      <div class="H" style="font-size:132px">карточки<br>для <em>wb и ozon</em></div>
+    </div>
+    <div class="t" style="grid-area:p;padding:0;background:#D9DADF">
+      <img src="../avito-visual/img/photo.webp" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%">
+      <div style="position:absolute;left:20px;right:20px;bottom:20px;background:#fff;border-radius:24px;padding:18px 22px"><div class="lab" style="font-size:32px">станислав</div><div class="sub" style="margin-top:6px;font-size:22px">дизайнер карточек</div></div>
+    </div>
+    <div class="t yel" style="grid-area:r"><div class="stars">★★★★★</div><div class="big" style="font-size:120px;margin-top:auto">30+</div><div class="lab" style="font-size:30px;margin-top:10px">отзывов на авито</div></div>
+    <div class="t" style="grid-area:c;justify-content:center;gap:14px">
+      <div class="pl" style="align-self:flex-start">главный кадр</div><div class="pl" style="align-self:flex-start">инфографика</div><div class="pl" style="align-self:flex-start">карточка под ключ</div>
+    </div>
+    <div class="t w" style="grid-area:f"><img src="../avito-visual/img/fen.webp"></div>
+    <div class="t blue" style="grid-area:n;flex-direction:row;align-items:center"><div class="lab" style="font-size:48px">написать в сообщения</div><div class="arr">→</div></div>
+  </div></div>
+</section>
+
+<!-- 2 ПРОБЛЕМА -->
+<section class="s">
+  <div class="bl" style="left:-120px;top:40px;height:330px"></div><div class="bl" style="left:-120px;top:390px;height:770px"></div>
+  <div class="bl" style="right:-120px;top:40px;height:330px"></div><div class="bl" style="right:-120px;top:390px;height:770px"></div>
+  <div class="q"><div class="b" style="grid-template-columns:1fr 1fr;grid-template-rows:300px 1fr 1fr 200px;grid-template-areas:'h h' 'a b' 'c d' 'f f'">
+    <div class="t dark" style="grid-area:h;justify-content:flex-end"><span class="num">02 / 07</span><div class="H" style="font-size:118px">карточка<br><em>не продаёт?</em></div></div>
+    <div class="t" style="grid-area:a"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 3l14 7-6 2-2 6z"/><path d="M13 13l5 5"/></svg></div><div class="lab">мало кликов</div><div class="sub">листают мимо вашего товара</div></div>
+    <div class="t" style="grid-area:b"><div class="ic"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><div class="lab">не выделяется</div><div class="sub">выглядит как у всех соседей</div></div>
+    <div class="t" style="grid-area:c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div><div class="lab">слабые фото</div><div class="sub">товар есть, а подачи нет</div></div>
+    <div class="t" style="grid-area:d"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div><div class="lab">непонятно</div><div class="sub">выгоды не видно с первого слайда</div></div>
+    <div class="t blue" style="grid-area:f;flex-direction:row;align-items:center"><div class="H" style="font-size:64px;letter-spacing:-2px">товар хороший —<br>подача <span style="color:var(--yel)">слабая</span></div><div class="arr">→</div></div>
+  </div></div>
+</section>
+
+<!-- 3 ЧТО В КАРТОЧКЕ -->
+<section class="s">
+  <div class="bl" style="left:-120px;top:40px;height:260px"></div><div class="bl" style="left:-120px;top:320px;height:840px"></div>
+  <div class="bl" style="right:-120px;top:40px;height:600px"></div><div class="bl" style="right:-120px;top:660px;height:500px"></div>
+  <div class="q"><div class="b" style="grid-template-columns:1fr 1.25fr 1fr;grid-template-rows:240px 1fr 1fr 170px;grid-template-areas:'h h h' 'a f b' 'c f d' 'e e e'">
+    <div class="t dark" style="grid-area:h;justify-content:flex-end"><span class="num">03 / 07</span><div class="H" style="font-size:100px">что будет <em>в карточке</em></div></div>
+    <div class="t" style="grid-area:a"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h5"/></svg></div><div class="lab" style="font-size:34px">главный<br>кадр</div></div>
+    <div class="t" style="grid-area:b"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></div><div class="lab" style="font-size:34px">преиму&shy;щества</div></div>
+    <div class="t" style="grid-area:c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div class="lab" style="font-size:34px">характе&shy;ристики</div></div>
+    <div class="t" style="grid-area:d"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/></svg></div><div class="lab" style="font-size:34px">комплек&shy;тация</div></div>
+    <div class="t w" style="grid-area:f"><img src="../avito-visual/img/fen.webp"></div>
+    <div class="t yel" style="grid-area:e;flex-direction:row;align-items:center"><div class="lab" style="font-size:44px">+ остальные слайды под ваш товар</div></div>
+  </div></div>
+</section>
+
+<!-- 4 КАК РАБОТАЕМ -->
+<section class="s">
+  <div class="bl" style="left:-120px;top:40px;height:260px"></div><div class="bl" style="left:-120px;top:320px;height:840px"></div>
+  <div class="bl" style="right:-120px;top:40px;height:260px"></div><div class="bl" style="right:-120px;top:320px;height:840px"></div>
+  <div class="q"><div class="b" style="grid-template-columns:1fr 1fr;grid-template-rows:240px 1fr 1fr 250px;grid-template-areas:'h h' 'a b' 'c d' 'r r'">
+    <div class="t dark" style="grid-area:h;justify-content:flex-end"><span class="num">04 / 07</span><div class="H" style="font-size:110px">как <em>работаем</em></div></div>
+    <div class="t"><div class="big" style="font-size:96px;color:var(--blue);margin-bottom:auto">01</div><div class="lab">пишете<br>в сообщения</div></div>
+    <div class="t"><div class="big" style="font-size:96px;color:var(--blue);margin-bottom:auto">02</div><div class="lab">присылаете фото<br>и ссылку</div></div>
+    <div class="t"><div class="big" style="font-size:96px;color:var(--blue);margin-bottom:auto">03</div><div class="lab">согласуем<br>структуру</div></div>
+    <div class="t blue"><div class="big" style="font-size:96px;color:var(--yel);margin-bottom:auto">04</div><div class="lab">получаете<br>готовые файлы</div></div>
+    <div class="t" style="grid-area:r"><div class="stars">★★★★★</div><div class="q-t" style="margin-top:12px;font-size:32px">«Сделали карточку в течение 1 рабочего дня, самой карточкой доволен»</div><div class="q-a"><b>Э</b>Эпицентр · отзыв на Авито</div></div>
+  </div></div>
+</section>
+
+<!-- 5 РАБОТЫ -->
+<section class="s">
+  <div class="bl" style="left:-120px;top:40px;height:200px"></div><div class="bl" style="left:-120px;top:260px;height:900px"></div>
+  <div class="bl" style="right:-120px;top:40px;height:200px"></div><div class="bl" style="right:-120px;top:260px;height:900px"></div>
+  <div class="q"><div class="b" style="grid-template-columns:1fr 1fr 1fr;grid-template-rows:200px 1fr 1fr;grid-template-areas:'h h h' 'f v s' 'f v o'">
+    <div class="t dark" style="grid-area:h;justify-content:flex-end"><span class="num">05 / 07</span><div class="H" style="font-size:110px">мои <em>работы</em></div></div>
+    <div class="t w" style="grid-area:f"><img src="../avito-visual/img/fen.webp"></div>
+    <div class="t w" style="grid-area:v"><img src="../avito-visual/img/vacuum.webp"></div>
+    <div class="t w" style="grid-area:s"><img src="../avito-visual/img/superstar.webp"></div>
+    <div class="t w" style="grid-area:o"><img src="../avito-visual/img/mattress.webp"></div>
+  </div></div>
+</section>
+
+<!-- 6 ОТЗЫВЫ -->
+<section class="s">
+  <div class="bl" style="left:-120px;top:40px;height:200px"></div><div class="bl" style="left:-120px;top:260px;height:900px"></div>
+  <div class="bl" style="right:-120px;top:40px;height:500px"></div><div class="bl" style="right:-120px;top:560px;height:600px"></div>
+  <div class="q"><div class="b" style="grid-template-columns:1fr 1fr;grid-template-rows:200px 1fr 1fr 1fr;grid-template-areas:'h h' 'n a' 'n b' 'c d'">
+    <div class="t dark" style="grid-area:h;justify-content:flex-end"><span class="num">06 / 07</span><div class="H" style="font-size:110px">что <em>говорят</em></div></div>
+    <div class="t yel" style="grid-area:n"><div class="stars">★★★★★</div><div class="big" style="font-size:230px;margin-top:auto">30+</div><div class="lab" style="font-size:44px;margin-top:14px">отзывов<br>на авито</div></div>
+    <div class="t" style="grid-area:a"><div class="q-t">«Заказала инфографику на фен — отдача на следующий день, качество на высшем уровне!»</div><div class="q-a"><b>К</b>клиент · Telegram</div></div>
+    <div class="t" style="grid-area:b"><div class="q-t">«Дизайн был выполнен в срок, даже раньше. Буду обращаться ещё»</div><div class="q-a"><b>Т</b>Товары в каждый дом · Авито</div></div>
+    <div class="t" style="grid-area:c"><div class="q-t">«Карточка для ВБ получилась отличная. Планирую работать дальше!»</div><div class="q-a"><b>А</b>Александра · Авито</div></div>
+    <div class="t" style="grid-area:d"><div class="q-t">«Всё сделано чётко по тех заданию. Фото яркие и красочные»</div><div class="q-a"><b>А</b>Анастасия и Александр</div></div>
+  </div></div>
+</section>
+
+<!-- 7 ПРЕДЛОЖЕНИЕ -->
+<section class="s">
+  <div class="bl" style="left:-120px;top:40px;height:240px"></div><div class="bl" style="left:-120px;top:300px;height:860px"></div>
+  <div class="bl" style="right:-120px;top:40px;height:240px"></div><div class="bl" style="right:-120px;top:300px;height:860px"></div>
+  <div class="q"><div class="b" style="grid-template-columns:1fr 1fr;grid-template-rows:240px 1fr 1fr 200px;grid-template-areas:'h h' 'a b' 'c c' 'n n'">
+    <div class="t dark" style="grid-area:h;justify-content:flex-end"><span class="num">07 / 07</span><div class="H" style="font-size:104px">с чего <em>начать</em></div></div>
+    <div class="t" style="grid-area:a"><div class="lab">главный кадр</div><div class="sub">чтобы на товар нажимали</div><div class="big" style="font-size:88px;margin-top:auto;letter-spacing:-3px">от ___ ₽</div></div>
+    <div class="t" style="grid-area:b"><div class="lab">под ключ</div><div class="sub">главный кадр и все слайды</div><div class="big" style="font-size:88px;margin-top:auto;letter-spacing:-3px">от ___ ₽</div></div>
+    <div class="t yel" style="grid-area:c;flex-direction:row;align-items:center;gap:30px"><div><div class="lab" style="font-size:56px">разбор карточки</div><div class="sub" style="color:#4a4a3a;font-size:30px">пришлите ссылку — скажу, что мешает продажам</div></div><div class="big" style="font-size:120px;margin-left:auto">0 ₽</div></div>
+    <div class="t blue" style="grid-area:n;flex-direction:row;align-items:center"><div class="lab" style="font-size:56px">написать в сообщения</div><div class="arr" style="font-size:80px">→</div></div>
+  </div></div>
+</section>
+
+<script>if(location.hash==='#guide')document.body.classList.add('guide')</script>
+</body></html>
