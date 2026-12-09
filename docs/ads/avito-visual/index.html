@@ -55,6 +55,55 @@ body{background:#222;font-family:G,sans-serif}
 .s4 .k3{left:780px;top:560px;width:300px;height:400px;transform:rotate(-9deg)}
 .s4 .hi{position:absolute;left:470px;top:780px;background:#141414;color:#FFD21F;font-weight:800;font-size:56px;letter-spacing:-1.5px;padding:22px 34px;border-radius:24px;transform:rotate(-4deg);z-index:3}
 .s4 .logo{right:90px;bottom:60px}
+
+.cr{position:absolute;border-radius:26px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.25)}
+.cr img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.06)}
+
+/* 5 — лента, зелёный */
+.s5{background:#0F8A52;color:#fff}
+.s5 .phone{position:absolute;left:740px;top:70px;width:520px;height:1060px;background:#0b0b0c;border-radius:70px;padding:18px}
+.s5 .scr{width:100%;height:100%;background:#F2F2F4;border-radius:54px;overflow:hidden;padding:84px 18px 0}
+.s5 .bar{height:54px;border-radius:16px;background:#fff;margin-bottom:18px}
+.s5 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.s5 .sk{background:#fff;border-radius:18px;padding:10px;height:420px}
+.s5 .sk i{display:block;background:#DADADF;border-radius:12px;height:300px;margin-bottom:12px}
+.s5 .sk b{display:block;height:16px;border-radius:8px;background:#E4E4E8;margin:8px 4px}
+.s5 .sk b+b{width:60%}
+.s5 .mine{border-radius:18px;height:420px;overflow:hidden;outline:6px solid #FFD21F;outline-offset:4px;transform:scale(1.04);position:relative;z-index:2}
+.s5 .mine img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.s5 .t{left:100px;top:300px;font-size:96px}
+.s5 .t span{color:#FFD21F}
+.s5 .logo{left:100px;bottom:70px}
+
+/* 6 — стена работ */
+.s6{background:#111}
+.s6{background:#F1EEE9}.s6 .wall{position:absolute;left:-300px;top:-420px;width:2200px;display:grid;grid-template-columns:repeat(7,270px);gap:26px;transform:rotate(-14deg)}.s6 .wall div{height:360px;border-radius:22px;overflow:hidden}.s6 .wall div:nth-child(7n+2),.s6 .wall div:nth-child(7n+4),.s6 .wall div:nth-child(7n+6){transform:translateY(150px)}.s6 .wall img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.1)}
+.s6 .st{position:absolute;left:470px;top:290px;width:500px;height:500px;border-radius:50%;background:#FF5A1F;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-10deg);box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.s6 .st .big{font-weight:800;font-size:76px;letter-spacing:-2px;line-height:.95}
+.s6 .st .sm{font-weight:600;font-size:34px;margin-top:22px;opacity:.9}
+
+/* 7 — слои, фиолетовый */
+.s7{background:#5B2EFF;color:#fff;perspective:1800px}
+.s7 .stack{position:absolute;left:600px;top:380px;width:360px;height:480px;transform-style:preserve-3d;transform:rotateX(55deg) rotateZ(-35deg)}
+.s7 .ly{position:absolute;inset:0;border-radius:30px;overflow:hidden;box-shadow:0 40px 80px rgba(20,0,80,.45)}
+.s7 .ly img{width:100%;height:100%;object-fit:cover;display:block}
+.s7 .l1{transform:translateZ(0)}
+.s7 .l2{transform:translateZ(160px)}
+.s7 .l3{transform:translateZ(320px)}
+.s7 .tag{position:absolute;font-weight:600;font-size:30px;background:#fff;color:#2a1580;padding:12px 22px;border-radius:999px}
+.s7 .t{left:80px;top:80px;font-size:84px}
+.s7 .logo{left:80px;bottom:60px}
+
+/* 8 — сетка, лайм */
+.s8{background:#C6F24E;color:#121212}
+.s8 .g{position:absolute;left:80px;top:250px;display:grid;grid-template-columns:repeat(4,300px);gap:26px}
+.s8 .g div{height:540px;border-radius:24px;overflow:hidden}
+.s8 .g img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.12)}
+.s8 .g div:nth-child(odd){transform:translateY(-30px)}
+.s8 .g div:nth-child(even){transform:translateY(40px)}
+.s8 .t{left:80px;top:70px;font-size:76px}
+.s8 .logo{right:80px;bottom:60px}
+.s8 .pill2{position:absolute;left:80px;bottom:50px;background:#121212;color:#C6F24E;font-weight:600;font-size:32px;padding:16px 30px;border-radius:999px}
 </style></head><body>
 
 <section class="s s1">
@@ -92,6 +141,50 @@ body{background:#222;font-family:G,sans-serif}
   <div class="c k2"><img src="img/final.webp"></div>
   <div class="c k3"><img src="img/vacuum.webp"></div>
   <div class="hi">привет, я станислав</div>
+  <div class="logo">m/design</div>
+</section>
+
+<section class="s s5">
+  <div class="lbl t">заметят<br>в ленте<span>.</span></div>
+  <div class="phone"><div class="scr">
+    <div class="bar"></div>
+    <div class="grid">
+      <div class="sk"><i></i><b></b><b></b></div>
+      <div class="mine"><img src="img/tile-mine.webp"></div>
+      <div class="sk"><i></i><b></b><b></b></div>
+      <div class="sk"><i></i><b></b><b></b></div>
+    </div>
+  </div></div>
+  <div class="logo">m/design</div>
+</section>
+
+<section class="s s6">
+  <div class="wall"><div><img src="img/fen.webp"></div><div><img src="img/final.webp"></div><div><img src="img/superstar.webp"></div><div><img src="img/vacuum.webp"></div><div><img src="img/orange.webp"></div><div><img src="img/body.webp"></div><div><img src="img/mattress.webp"></div><div><img src="img/tile-mine.webp"></div><div><img src="img/model-scene.webp"></div><div><img src="img/fen.webp"></div><div><img src="img/final.webp"></div><div><img src="img/superstar.webp"></div><div><img src="img/vacuum.webp"></div><div><img src="img/orange.webp"></div><div><img src="img/body.webp"></div><div><img src="img/mattress.webp"></div><div><img src="img/tile-mine.webp"></div><div><img src="img/model-scene.webp"></div><div><img src="img/fen.webp"></div><div><img src="img/final.webp"></div><div><img src="img/superstar.webp"></div><div><img src="img/vacuum.webp"></div><div><img src="img/orange.webp"></div><div><img src="img/body.webp"></div><div><img src="img/mattress.webp"></div><div><img src="img/tile-mine.webp"></div><div><img src="img/model-scene.webp"></div><div><img src="img/fen.webp"></div><div><img src="img/final.webp"></div><div><img src="img/superstar.webp"></div><div><img src="img/vacuum.webp"></div><div><img src="img/orange.webp"></div><div><img src="img/body.webp"></div><div><img src="img/mattress.webp"></div><div><img src="img/tile-mine.webp"></div></div>
+  <div class="st"><div class="big">дизайн<br>карточек</div><div class="sm">wb · ozon</div></div>
+</section>
+
+<section class="s s7">
+  <div class="lbl t">карточка<br>под ключ</div>
+  <div class="stack">
+    <div class="ly l1"><img src="img/source-white.webp"></div>
+    <div class="ly l2"><img src="img/model-scene.webp"></div>
+    <div class="ly l3"><img src="img/final.webp"></div>
+  </div>
+  <div class="tag" style="left:1060px;top:200px">инфографика</div>
+  <div class="tag" style="left:1080px;top:420px">модель и сцена</div>
+  <div class="tag" style="left:1060px;top:660px">ваше фото</div>
+  <div class="logo">m/design</div>
+</section>
+
+<section class="s s8">
+  <div class="lbl t">инфографика для маркетплейсов</div>
+  <div class="g">
+    <div><img src="img/superstar.webp"></div>
+    <div><img src="img/orange.webp"></div>
+    <div><img src="img/body.webp"></div>
+    <div><img src="img/fen.webp"></div>
+  </div>
+  <div class="pill2">пишите — покажу больше работ</div>
   <div class="logo">m/design</div>
 </section>
 
