@@ -1,0 +1,110 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Авито — заметные креативы</title>
+<style>
+@font-face{font-family:G;src:url(img/Gilroy-Regular.woff2);font-weight:400}
+@font-face{font-family:G;src:url(img/Gilroy-Medium.woff2);font-weight:500}
+@font-face{font-family:G;src:url(img/Gilroy-Semibold.woff2);font-weight:600}
+:root{--ink:#1D1E22;--bg:#F6F4F2;--acc:#F59958;--t:#4A4B50;--t3:#8E8D8B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ddd;font-family:G,sans-serif;display:grid;gap:40px;padding:40px;justify-content:center}
+.s{width:1440px;height:1080px;position:relative;overflow:hidden;background:var(--bg);color:var(--ink)}
+.logo{position:absolute;left:80px;top:72px;font:600 40px/1 G;letter-spacing:-1px}
+.logo i{font-style:normal;color:var(--acc)}
+.who{position:absolute;left:80px;bottom:72px;display:flex;align-items:center;gap:20px}
+.who img{width:76px;height:76px;border-radius:50%;object-fit:cover}
+.who b{display:block;font:600 30px/1.1 G}.who span{font:400 22px/1.3 G;color:var(--t3)}
+.stars{color:var(--acc);letter-spacing:4px}
+/* 1 — отзыв в чате на оранжевом */
+.s1{background:var(--acc)}
+.s1 .logo i{color:#fff}
+.s1 h2{position:absolute;left:80px;top:170px;font:600 64px/1.05 G;letter-spacing:-2px;color:var(--ink)}
+.s1 .bubble{position:absolute;left:80px;right:200px;top:290px;background:#fff;border-radius:48px 48px 48px 12px;padding:56px 64px 48px}
+.s1 .bubble p{font:500 52px/1.18 G;letter-spacing:-1.2px}
+.s1 .bubble .m{margin-top:32px;font:500 26px/1 G;color:var(--t3);display:flex;gap:18px;align-items:center}
+.s1 .who span{color:rgba(29,30,34,.6)}
+.s1 .bubble.two{left:300px;right:80px;top:680px;border-radius:48px 48px 12px 48px;padding:44px 56px 40px}
+.s1 .bubble.two p{font-size:40px}
+/* 2 — 30+ отзывов */
+.s2 .big{position:absolute;left:72px;top:190px;font:600 400px/.85 G;letter-spacing:-22px}
+.s2 .cap{position:absolute;left:84px;top:560px;font:600 60px/1.05 G;letter-spacing:-1.6px}
+.s2 .cap .stars{display:block;font-size:52px;margin-top:22px}
+.s2 .list{position:absolute;right:72px;top:72px;bottom:72px;width:620px;display:flex;flex-direction:column;gap:24px;justify-content:center}
+.s2 .r{background:#fff;border-radius:32px;padding:36px 40px}
+.s2 .r p{font:500 34px/1.25 G;letter-spacing:-.4px}
+.s2 .r span{display:block;margin-top:18px;font:500 22px G;color:var(--t3)}
+/* 3 — какую купят */
+.s3 h2{position:absolute;left:0;right:0;top:150px;text-align:center;font:600 92px/1 G;letter-spacing:-3px}
+.s3 .pair{position:absolute;left:0;right:0;top:300px;display:flex;justify-content:center;gap:56px}
+.s3 .card{width:440px;height:586px;border-radius:28px;overflow:hidden;position:relative;background:#fff}
+.s3 .card.a{background:#E7E4E0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+.s3 .card.a .ph{width:220px;height:220px;border-radius:24px;background:#D3CFCA}
+.s3 .card.a .ln{height:22px;border-radius:11px;background:#D3CFCA}
+.s3 .card.b{background:url(img/wall.webp) no-repeat;background-size:2637px auto;background-position:-1345px -412px}
+.s3 .lab{position:absolute;left:0;right:0;bottom:-70px;text-align:center;font:500 32px G;color:var(--t3)}
+.s3 .lab.on{color:var(--ink)}
+.s3 .pair>div{position:relative}
+/* 4 — тёмный, на который нажимают */
+.s4{background:var(--ink);color:#fff}
+.s4 .logo i{color:var(--acc)}
+.s4 h2{position:absolute;left:80px;top:180px;font:600 116px/1 G;letter-spacing:-4px}
+.s4 h2 em{font-style:normal;color:var(--acc)}
+.s4 .strip{position:absolute;left:-40px;right:-40px;bottom:-10px;height:440px;background:url(img/strip.webp) center/cover}
+.s4 .cur{position:absolute;left:690px;bottom:250px;width:120px;filter:drop-shadow(0 0 0 #000)}
+.s4 .ring{position:absolute;left:640px;bottom:300px;width:110px;height:110px;border:6px solid var(--acc);border-radius:50%}
+/* 5 — ценник */
+.s5 .tag{position:absolute;left:80px;top:220px;width:740px;height:660px;background:var(--ink);color:#fff;border-radius:40px;padding:90px 70px;transform:rotate(-4deg)}
+.s5 .tag:before{content:"";position:absolute;right:56px;top:56px;width:44px;height:44px;border-radius:50%;background:var(--bg)}
+.s5 .tag small{font:500 34px G;color:#B9B7B3}
+.s5 .tag b{display:block;font:600 180px/1 G;letter-spacing:-8px;margin:30px 0 30px;white-space:nowrap}
+.s5 .tag b sub{font-size:110px;vertical-align:baseline;letter-spacing:0}
+.s5 .tag p{font:500 38px/1.25 G;color:#fff}
+.s5 ul{position:absolute;left:880px;top:300px;list-style:none;display:flex;flex-direction:column;gap:40px}
+.s5 li{font:600 46px/1.1 G;letter-spacing:-1px;max-width:480px}
+.s5 li span{display:block;font:500 26px/1.3 G;color:var(--t3);letter-spacing:0;margin-top:10px}
+.s5 li:before{content:"";display:block;width:56px;height:6px;border-radius:3px;background:var(--acc);margin-bottom:18px}
+</style></head><body>
+
+<section class="s s1" id="s1">
+  <div class="logo">m<i>/</i>design</div>
+  <h2>Что пишут после заказа</h2>
+  <div class="bubble">
+    <p>«Сделали карточку в&nbsp;течение 1&nbsp;рабочего дня, самой карточкой доволен, так-же очень приятная цена за главный слайд»</p>
+    <div class="m"><span class="stars">★★★★★</span> Эпицентр · отзыв на Авито</div>
+  </div>
+  <div class="bubble two">
+    <p>«Заказала инфографику на фен, цена, отдача(следующий день после заказа) качество все на высшем уровне!»</p>
+    <div class="m">клиентка · сообщение в Telegram</div>
+  </div>
+  <div class="who"><img src="img/avatar.webp" alt=""><div><b>Мунтяну Станислав</b><span>инфографика для маркетплейсов</span></div></div>
+</section>
+
+<section class="s s2" id="s2">
+  <div class="logo">m<i>/</i>design</div>
+  <div class="big">30+</div>
+  <div class="cap">отзывов на Авито<span class="stars">★★★★★</span></div>
+  <div class="list">
+    <div class="r"><p>«Карточка для ВБ получилась отличная. Планирую работать дальше!!! Спасибо!»</p><span>Александра</span></div>
+    <div class="r"><p>«Все отлично,выполняет работу на 5+ и что самое главное в сроки,однозначно рекомендую 👍»</p><span>Рыбанутый магазин</span></div>
+    <div class="r"><p>«Быстро,профессионально.Все понравилось.Рекомендую!»</p><span>Юлия</span></div>
+  </div>
+  <div class="who"><img src="img/avatar.webp" alt=""><div><b>Мунтяну Станислав</b><span>инфографика для маркетплейсов</span></div></div>
+</section>
+
+
+<section class="s s4" id="s3">
+  <div class="logo">m<i>/</i>design</div>
+  <h2>Карточка,<br>на которую<br><em>нажимают</em></h2>
+  <div class="strip"></div>
+  <div class="ring"></div>
+  <svg class="cur" viewBox="0 0 24 24"><path d="M4 2l15 9-6.5 1.5L16 20l-3 1.5-3.5-7.5L4 18z" fill="#fff" stroke="#1D1E22" stroke-width="1.2" stroke-linejoin="round"/></svg>
+</section>
+
+<section class="s s5" id="s4">
+  <div class="logo">m<i>/</i>design</div>
+  <div class="tag"><small>инфографика для WB и Ozon</small><b>от 450<sub> ₽</sub></b><p>Цену за ваш товар назову в&nbsp;сообщениях</p></div>
+  <ul>
+    <li>−20% на первые три заказа<span>для новых клиентов</span></li>
+    <li>7 дней правок бесплатно<span>с момента сдачи</span></li>
+    <li>Живая обложка в подарок<span>к любому заказу</span></li>
+  </ul>
+</section>
+</body></html>
