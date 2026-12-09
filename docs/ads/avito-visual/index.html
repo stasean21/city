@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>avito visual</title>
+<style>
+@font-face{font-family:G;src:url(img/Gilroy-Extrabold.woff2);font-weight:800}
+@font-face{font-family:G;src:url(img/Gilroy-Semibold.woff2);font-weight:600}
+@font-face{font-family:G;src:url(img/Gilroy-Medium.woff2);font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#222;font-family:G,sans-serif}
+.s{width:1440px;height:1080px;position:relative;overflow:hidden;margin:0 0 40px}
+.c{position:absolute;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.28)}
+.c img{display:block;width:100%;height:100%;object-fit:cover}
+.frame{background:#fff;padding:14px;border-radius:30px}
+.frame img{border-radius:18px}
+.logo{position:absolute;font-weight:600;font-size:34px;letter-spacing:-1px}
+.logo b{font-weight:600;opacity:.55}
+.lbl{position:absolute;font-weight:800;letter-spacing:-1.5px;line-height:1}
+
+/* 1 — было / стало, красный */
+.s1{background:#E3262B;color:#fff}
+.s1 .a{left:90px;top:250px;width:420px;height:560px;transform:rotate(-7deg)}
+.s1 .b{left:760px;top:70px;width:600px;height:800px;transform:rotate(4deg)}
+.s1 .arrow{position:absolute;left:500px;top:330px;width:330px}
+.s1 .t1{left:110px;top:120px;font-size:64px}
+.s1 .t2{left:860px;top:930px;font-size:64px}
+.s1 .logo{left:90px;bottom:60px}
+
+/* 2 — путь, чёрный */
+.s2{background:#111214;color:#fff}
+.s2 .row{position:absolute;left:70px;top:320px;display:flex;gap:28px}
+.s2 .f{position:relative;width:305px;height:407px;border-radius:24px;overflow:hidden}
+.s2 .f img{width:100%;height:100%;object-fit:cover;display:block}
+.s2 .f.last{outline:6px solid #FF5A1F;outline-offset:6px}
+.s2 .n{position:absolute;left:16px;bottom:14px;width:46px;height:46px;border-radius:50%;background:#fff;color:#111;font-weight:800;font-size:24px;display:flex;align-items:center;justify-content:center}
+.s2 .last .n{background:#FF5A1F;color:#fff}
+.s2 .t{left:70px;top:150px;font-size:88px}
+.s2 .t span{color:#FF5A1F}
+.s2 .sub{position:absolute;left:70px;top:770px;display:flex;gap:28px;font-weight:500;font-size:28px;color:#9A9BA0}
+.s2 .sub div{width:305px}
+.s2 .logo{left:70px;bottom:70px}
+
+/* 3 — веер, синий */
+.s3{background:#2B4BFF;color:#fff}
+.s3 .c{width:480px;height:640px;top:200px}
+.s3 .l{left:120px;transform:rotate(-12deg);top:250px}
+.s3 .r{left:840px;transform:rotate(12deg);top:250px}
+.s3 .m{left:480px;top:150px;width:520px;height:693px;z-index:2}
+.s3 .t{left:0;right:0;text-align:center;top:60px;font-size:72px}
+.s3 .logo{left:0;right:0;text-align:center;bottom:50px}
+
+/* 4 — автор, жёлтый */
+.s4{background:#FFD21F;color:#141414}
+.s4 .p{left:110px;top:150px;width:560px;height:700px;transform:rotate(-3deg)}
+.s4 .k1{left:760px;top:110px;width:330px;height:440px;transform:rotate(6deg)}
+.s4 .k2{left:1010px;top:330px;width:330px;height:440px;transform:rotate(-5deg)}
+.s4 .k3{left:780px;top:560px;width:300px;height:400px;transform:rotate(-9deg)}
+.s4 .hi{position:absolute;left:470px;top:780px;background:#141414;color:#FFD21F;font-weight:800;font-size:56px;letter-spacing:-1.5px;padding:22px 34px;border-radius:24px;transform:rotate(-4deg);z-index:3}
+.s4 .logo{right:90px;bottom:60px}
+</style></head><body>
+
+<section class="s s1">
+  <div class="lbl t1">было</div>
+  <div class="c frame a"><img src="img/source-white.webp"></div>
+  <svg class="arrow" viewBox="0 0 330 200" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M10 150 C 90 20, 220 10, 300 90"/><path d="M240 92 L302 94 L292 32"/></svg>
+  <div class="c b"><img src="img/final.webp"></div>
+  <div class="lbl t2">стало</div>
+  <div class="logo">m/design</div>
+</section>
+
+<section class="s s2">
+  <div class="lbl t">из одного фото <span>→</span> карточка</div>
+  <div class="row">
+    <div class="f"><img src="img/source-white.webp"><div class="n">1</div></div>
+    <div class="f"><img src="img/model-white.webp"><div class="n">2</div></div>
+    <div class="f"><img src="img/model-scene.webp"><div class="n">3</div></div>
+    <div class="f last"><img src="img/final.webp"><div class="n">4</div></div>
+  </div>
+  <div class="sub"><div>ваше фото</div><div>модель</div><div>сцена</div><div>готовая карточка</div></div>
+  <div class="logo">m/design</div>
+</section>
+
+<section class="s s3">
+  <div class="lbl t">карточки для wb и ozon</div>
+  <div class="c l"><img src="img/fen.webp"></div>
+  <div class="c r"><img src="img/vacuum.webp"></div>
+  <div class="c m"><img src="img/final.webp"></div>
+  <div class="logo">m/design</div>
+</section>
+
+<section class="s s4">
+  <div class="c p"><img src="img/photo.webp"></div>
+  <div class="c k1"><img src="img/fen.webp"></div>
+  <div class="c k2"><img src="img/final.webp"></div>
+  <div class="c k3"><img src="img/vacuum.webp"></div>
+  <div class="hi">привет, я станислав</div>
+  <div class="logo">m/design</div>
+</section>
+
+</body></html>
