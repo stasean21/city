@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>avito funnel visual</title>
+<style>
+@font-face{font-family:G;src:url(../avito-visual/img/Gilroy-Extrabold.woff2);font-weight:800}
+@font-face{font-family:G;src:url(../avito-visual/img/Gilroy-Semibold.woff2);font-weight:600}
+@font-face{font-family:G;src:url(../avito-visual/img/Gilroy-Medium.woff2);font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#222;font-family:G,sans-serif}
+.s{width:1440px;height:1080px;position:relative;overflow:hidden;margin:0 0 40px}
+/* всё важное — в центральном квадрате 1080×1080 (мобильный кроп) */
+.q{position:absolute;left:180px;top:0;width:1080px;height:1080px}
+.guide .q{outline:4px dashed rgba(255,255,255,.9);outline-offset:-4px}
+.c{position:absolute;border-radius:26px;overflow:hidden;box-shadow:0 26px 56px rgba(0,0,0,.28)}
+.c img{display:block;width:100%;height:100%;object-fit:cover}
+.frame{background:#fff;padding:12px;border-radius:28px}
+.frame img{border-radius:18px}
+.h{position:absolute;font-weight:800;letter-spacing:-2px;line-height:1}
+.logo{position:absolute;left:70px;bottom:56px;font-weight:600;font-size:32px;letter-spacing:-1px}
+.pg{position:absolute;right:70px;bottom:56px;font-weight:600;font-size:28px;opacity:.6}
+
+/* 1 обложка */
+.s1{background:#E3262B;color:#fff}
+.s1 .a{left:60px;top:300px;width:340px;height:453px;transform:rotate(-7deg)}
+.s1 .b{left:470px;top:110px;width:540px;height:720px;transform:rotate(4deg)}
+.s1 svg{position:absolute;left:330px;top:330px;width:220px}
+.s1 .t1{left:80px;top:170px;font-size:60px}
+.s1 .t2{left:620px;top:890px;font-size:60px}
+.s1 .bleed{position:absolute;top:0;bottom:0;width:180px}
+
+/* 2 проблема */
+.s2{background:#DEDEE3;color:#1a1a1d}
+.s2 .h{left:70px;top:90px;font-size:76px}
+.s2 .grid{position:absolute;left:70px;top:330px;display:grid;grid-template-columns:repeat(3,300px);gap:20px}
+.s2 .sk{height:300px;border-radius:22px;background:#fff;padding:12px}
+.s2 .sk i{display:block;height:200px;border-radius:14px;background:#C9C9CF}
+.s2 .sk b{display:block;height:14px;border-radius:7px;background:#E1E1E5;margin:14px 4px 0}
+.s2 .sk b+b{width:55%;margin-top:10px}
+.s2 .me{position:relative}
+.s2 .me i{background:url(../avito-visual/img/source-white.webp) center/cover;filter:saturate(.35) brightness(1.05)}
+.s2 .q2{position:absolute;right:-14px;top:-14px;width:64px;height:64px;border-radius:50%;background:#1a1a1d;color:#fff;font-weight:800;font-size:38px;display:flex;align-items:center;justify-content:center}
+.s2 .bl{position:absolute;inset:0;background:repeating-linear-gradient(90deg,#D3D3D9 0 1px,transparent 1px 60px)}
+
+/* 3 решение */
+.s3{background:#111214;color:#fff}
+.s3 .h{left:70px;top:110px;font-size:80px}
+.s3 .h span{color:#FF5A1F}
+.s3 .row{position:absolute;left:70px;top:340px;display:flex;align-items:center;gap:14px}
+.s3 .f{width:290px;height:387px;border-radius:22px;overflow:hidden;position:relative}
+.s3 .f img{width:100%;height:100%;object-fit:cover;display:block}
+.s3 .f.last{outline:6px solid #FF5A1F;outline-offset:5px}
+.s3 .ar{color:#FF5A1F;font-weight:800;font-size:40px;width:30px;text-align:center}
+.s3 .sub{position:absolute;left:70px;top:770px;display:flex;gap:44px;font-weight:500;font-size:28px;color:#9A9BA0}
+.s3 .sub div{width:290px}
+
+/* 4 результат */
+.s4{background:#0F8A52;color:#fff}
+.s4 .h{left:70px;top:330px;font-size:92px}
+.s4 .h span{color:#FFD21F}
+.s4 .phone{position:absolute;left:560px;top:90px;width:460px;height:1040px;background:#0b0b0c;border-radius:64px;padding:16px}
+.s4 .scr{width:100%;height:100%;background:#F2F2F4;border-radius:50px;overflow:hidden;padding:70px 16px 0}
+.s4 .bar{height:48px;border-radius:14px;background:#fff;margin-bottom:16px}
+.s4 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.s4 .sk{background:#fff;border-radius:16px;padding:9px;height:370px}
+.s4 .sk i{display:block;background:#DADADF;border-radius:10px;height:262px;margin-bottom:10px}
+.s4 .sk b{display:block;height:14px;border-radius:7px;background:#E4E4E8;margin:8px 4px}
+.s4 .sk b+b{width:60%}
+.s4 .mine{border-radius:16px;height:370px;overflow:hidden;outline:6px solid #FFD21F;outline-offset:4px;transform:scale(1.05);position:relative;z-index:2}
+.s4 .mine img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+
+/* 5 работы */
+.s5{background:#2B4BFF;color:#fff}
+.s5 .wall{position:absolute;left:-260px;top:-420px;width:2200px;display:grid;grid-template-columns:repeat(7,270px);gap:26px;transform:rotate(-14deg)}
+.s5 .wall div{height:360px;border-radius:22px;overflow:hidden}
+.s5 .wall div:nth-child(7n+2),.s5 .wall div:nth-child(7n+4),.s5 .wall div:nth-child(7n+6){transform:translateY(150px)}
+.s5 .wall img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.1)}
+.s5 .st{position:absolute;left:290px;top:290px;width:500px;height:500px;border-radius:50%;background:#2B4BFF;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-8deg);box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.s5 .st .big{font-weight:800;font-size:78px;letter-spacing:-2px;line-height:.95}
+.s5 .st .sm{font-weight:600;font-size:32px;margin-top:20px;opacity:.9}
+.s5 .logo,.s5 .pg{background:#2B4BFF;padding:6px 14px;border-radius:12px}
+
+/* 6 обо мне */
+.s6{background:#FFD21F;color:#141414}
+.s6 .p{left:70px;top:110px;width:520px;height:650px;transform:rotate(-3deg)}
+.s6 .k1{left:640px;top:120px;width:330px;height:440px;transform:rotate(6deg)}
+.s6 .k2{left:660px;top:470px;width:300px;height:400px;transform:rotate(-6deg)}
+.s6 .hi{position:absolute;left:120px;top:740px;background:#141414;color:#FFD21F;font-weight:800;font-size:54px;letter-spacing:-1.5px;padding:20px 32px;border-radius:24px;transform:rotate(-4deg);z-index:3}
+.s6 .rv{position:absolute;left:150px;top:860px;background:#fff;color:#141414;font-weight:600;font-size:34px;padding:16px 28px;border-radius:999px;transform:rotate(-4deg);z-index:3}
+.s6 .rv span{color:#FF8A00}
+
+/* 7 призыв */
+.s7{background:#E3262B;color:#fff}
+.s7 .h{left:70px;top:100px;font-size:96px}
+.s7 .steps{position:absolute;left:70px;top:330px;display:flex;flex-direction:column;gap:26px}
+.s7 .st{display:flex;align-items:center;gap:30px;font-weight:600;font-size:46px;letter-spacing:-1px}
+.s7 .n{width:96px;height:96px;border-radius:50%;background:#fff;color:#E3262B;font-weight:800;font-size:50px;display:flex;align-items:center;justify-content:center;flex:none}
+.s7 .btn{position:absolute;left:70px;top:770px;background:#141414;color:#fff;font-weight:800;font-size:52px;letter-spacing:-1px;padding:30px 48px;border-radius:28px}
+.s7 .k{left:720px;top:560px;width:300px;height:400px;transform:rotate(8deg)}
+</style></head><body>
+
+<!-- 1 -->
+<section class="s s1"><div class="q">
+  <div class="h t1">было</div>
+  <div class="c frame a"><img src="../avito-visual/img/source-white.webp"></div>
+  <svg viewBox="0 0 220 140" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="M10 110 C 60 20, 150 10, 205 60"/><path d="M160 62 L207 64 L200 18"/></svg>
+  <div class="c b"><img src="../avito-visual/img/final.webp"></div>
+  <div class="h t2">стало</div>
+  <div class="logo">m/design</div>
+</div></section>
+
+<!-- 2 -->
+<section class="s s2"><div class="bl"></div><div class="q">
+  <div class="h">обычное фото<br>теряется в ленте</div>
+  <div class="grid">
+    <div class="sk"><i></i><b></b><b></b></div>
+    <div class="sk"><i></i><b></b><b></b></div>
+    <div class="sk"><i></i><b></b><b></b></div>
+    <div class="sk"><i></i><b></b><b></b></div>
+    <div class="sk me"><i></i><b></b><b></b><div class="q2">?</div></div>
+    <div class="sk"><i></i><b></b><b></b></div>
+  </div>
+  <div class="logo">m/design</div><div class="pg">2/7</div>
+</div></section>
+
+<!-- 3 -->
+<section class="s s3"><div class="q">
+  <div class="h">из одного фото<br><span>→</span> карточка</div>
+  <div class="row">
+    <div class="f"><img src="../avito-visual/img/source-white.webp"></div><div class="ar">›</div>
+    <div class="f"><img src="../avito-visual/img/model-scene.webp"></div><div class="ar">›</div>
+    <div class="f last"><img src="../avito-visual/img/final.webp"></div>
+  </div>
+  <div class="sub"><div>ваше фото</div><div>модель и сцена</div><div>готовая карточка</div></div>
+  <div class="logo">m/design</div><div class="pg">3/7</div>
+</div></section>
+
+<!-- 4 -->
+<section class="s s4"><div class="q">
+  <div class="h">а такую<br>заметят<span>.</span></div>
+  <div class="phone"><div class="scr"><div class="bar"></div><div class="grid">
+    <div class="sk"><i></i><b></b><b></b></div>
+    <div class="mine"><img src="../avito-visual/img/tile-mine.webp"></div>
+    <div class="sk"><i></i><b></b><b></b></div>
+    <div class="sk"><i></i><b></b><b></b></div>
+  </div></div></div>
+  <div class="logo">m/design</div><div class="pg" style="right:auto;left:400px">4/7</div>
+</div></section>
+
+<!-- 5 -->
+<section class="s s5"><div class="wall" id="wall"></div><div class="q">
+  <div class="st"><div class="big">мои<br>работы</div><div class="sm">wb · ozon</div></div>
+  <div class="logo">m/design</div><div class="pg">5/7</div>
+</div></section>
+
+<!-- 6 -->
+<section class="s s6"><div class="q">
+  <div class="c p"><img src="../avito-visual/img/photo.webp"></div>
+  <div class="c k1"><img src="../avito-visual/img/fen.webp"></div>
+  <div class="c k2"><img src="../avito-visual/img/vacuum.webp"></div>
+  <div class="hi">привет, я станислав</div>
+  <div class="rv"><span>★</span> 30+ отзывов на авито</div>
+  <div class="pg">6/7</div>
+</div></section>
+
+<!-- 7 -->
+<section class="s s7"><div class="q">
+  <div class="h">как заказать</div>
+  <div class="steps">
+    <div class="st"><div class="n">1</div>пишете в сообщения</div>
+    <div class="st"><div class="n">2</div>присылаете фото товара</div>
+    <div class="st"><div class="n">3</div>получаете карточку</div>
+  </div>
+  <div class="btn">написать →</div>
+  <div class="c k"><img src="../avito-visual/img/final.webp"></div>
+  <div class="logo" style="left:auto;right:70px">m/design</div>
+</div></section>
+
+<script>
+const im=['fen','final','superstar','vacuum','orange','body','mattress','tile-mine','model-scene'];
+document.getElementById('wall').innerHTML=Array.from({length:35},(_,i)=>`<div><img src="../avito-visual/img/${im[i%im.length]}.webp"></div>`).join('');
+if(location.hash==='#guide')document.body.classList.add('guide');
+</script>
+</body></html>
